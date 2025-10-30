@@ -1,4 +1,6 @@
-product_id,product_name,current_stock,lead_time_days
-1001,Classic T-Shirt,150,10
-1002,Leather Wallet,80,20
-1003,Coffee Mug,200,15
+product_id,product_name,item_price,current_stock,lead_time_days,ordering_cost,holding_cost_per_item
+1001,Classic T-Shirt,350,150,10,20,1.5
+1002,Leather Wallet,1200,80,20,50,5.0
+1003,Coffee Mug,150,200,15,15,0.5
+1004,Canvas Backpack,800,60,25,30,3.0
+1005,Steel Bottle,400,120,12,18,2.0
