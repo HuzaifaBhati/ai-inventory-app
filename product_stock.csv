@@ -1,0 +1,4 @@
+product_id,product_name,current_stock,lead_time_days
+1001,Classic T-Shirt,150,10
+1002,Leather Wallet,80,20
+1003,Coffee Mug,200,15
